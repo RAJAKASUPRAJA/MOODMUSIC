@@ -1,0 +1,51 @@
+body.page-bg {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: white;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.mood-btn {
+    padding: 20px;
+    border-radius: 12px;
+    background: #ffffff22;
+    border: 1px solid #ffffff55;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.main-btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: white;
+    color: #333;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.playlist-box {
+    background: #ffffff22;
+    padding: 20px;
+    border-radius: 12px;
+}
