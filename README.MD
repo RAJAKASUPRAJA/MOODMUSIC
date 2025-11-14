@@ -1,6 +1,6 @@
 🎵 Mood Music Project
 
-An interactive web-based music player that allows users to select songs based on mood, customize options, create playlists, and play audio seamlessly. This lightweight project is built using HTML, CSS, and JavaScript, and includes multiple interface pages along with screenshots.
+An interactive web-based music player that allows users to select songs based on mood, customize options, create playlists, and play audio seamlessly. This project is built using HTML, CSS, and JavaScript, and includes multiple interface pages along with screenshots.
 
 📁 Project Structure
 mood_music_project/
@@ -17,116 +17,117 @@ mood_music_project/
 └── style.css
 
 🌐 Pages Overview
-1. index.html
+index.html
 
-Acts as the homepage for selecting moods.
+Homepage for selecting moods
 
-Users can choose moods like Happy, Sad, Energetic, Calm, etc.
+Options like Happy, Sad, Energetic, Calm
 
-Clicking a mood takes the user to the song selection page.
+Leads to the song selection page
 
-2. playlist.html
+playlist.html
 
-Displays playlists organized by moods.
+Shows playlists classified by mood
 
-Allows users to browse preset playlists or manage their own.
+Users can browse or manage playlists
 
-Lightweight UI with CSS-based styling.
+player.html
 
-3. player.html
+Dedicated audio player
 
-Dedicated audio player page.
+Controls: Play, Pause, Next, Previous, Progress bar
 
-Includes controls like Play, Pause, Next, Previous, and Seek bar.
+customize.html
 
-Clean and intuitive design.
+UI customization (themes, colors, view modes)
 
-4. customize.html
-
-Page for customizing themes or UI preferences (colors, view modes, fonts).
-
-Helps users personalize their music experience.
-
-5. script.js
+script.js
 
 Handles:
 
 Mood selection
 
-Loading songs
+Song loading
 
-Controlling playback
+Playback functions
 
-Page navigation
+Navigation events
 
-6. style.css
+style.css
 
-Central styling for all pages.
+Styling for all pages
 
-Includes layout grids, buttons, hover effects, animations, and more.
+Layouts, buttons, animations, hover effects
 
 📸 Screenshots
+
+Below is the actual Markdown code that displays the screenshots.
+
 🎭 Mood Selection
+![Mood Selection](./screenshots/mood_selection.png)
+
 
 🎧 Song Selection
+![Song Selection](./screenshots/song_selection.png)
+
 
 ▶️ Audio Player
+![Audio Player](./screenshots/audio_play.png)
+
 
 🎨 Customize Page
+![Customize Page](./screenshots/customize.png)
+
 
 ✅ Features
 
-Mood-based song filtering
+Mood-based music filtering
 
-Visual UI with modern styling
+Modern UI with clean design
 
-Functional audio player
+Fully functional audio player
 
-Playlist organization
+Playlist support
 
-Customization options
+UI customization
 
-Pure HTML/CSS/JS — no backend required
+Pure HTML + CSS + JS (no backend)
 
 🚀 How to Run the Project
-
-Download or clone the repository:
-
+1. Clone the repository
 git clone https://github.com/yourusername/mood_music_project.git
 cd mood_music_project
 
+2. Open the homepage
 
-Open the homepage:
+Open index.html in any browser
 
-Right-click index.html
+3. Explore
 
-Choose Open With → Browser
-
-Explore:
-
-Select a mood
+Choose a mood
 
 Browse songs
 
-Play music in player.html
+Play tracks in player.html
 
-Customize UI in customize.html
+Customize themes in customize.html
 
 📌 To Do
 
- Add more moods and songs
+ Add more moods
 
- Improve playlist editing
+ Add more songs
 
- Add search functionality
+ Playlist editing
 
- Implement advanced audio effects
+ Search bar
 
- Connect to a backend (optional)
+ Sound effects / Equalizer
 
- Add login/user profiles
+ Optional backend
+
+ User account system
 
 📄 License
 
 This project is created for educational and personal use.
-It does not use external music APIs or store real user data.
