@@ -5,10 +5,10 @@ An interactive web-based music player that allows users to select songs based on
 📁 Project Structure
 mood_music_project/
 ├── screenshots/
-│   ├── audio play.png
+│   ├── audio_play.png
 │   ├── customize.png
-│   ├── mood selection.png
-│   └── song selection.png
+│   ├── mood_selection.png
+│   └── song_selection.png
 ├── customize.html
 ├── index.html
 ├── player.html
@@ -37,49 +37,40 @@ Lightweight UI with CSS-based styling.
 
 Dedicated audio player page.
 
-Includes controls like Play, Pause, Next, Previous, Seek bar, etc.
+Includes controls like Play, Pause, Next, Previous, and Seek bar.
 
-Designed to be clean and intuitive.
+Clean and intuitive design.
 
 4. customize.html
 
-Page for customizing themes or UI preferences (colors, view modes, fonts, etc.).
+Page for customizing themes or UI preferences (colors, view modes, fonts).
 
 Helps users personalize their music experience.
 
 5. script.js
 
-Contains all JavaScript logic for:
+Handles:
 
-Handling mood selection
+Mood selection
 
 Loading songs
 
-Controlling audio playback
+Controlling playback
 
-Navigating between pages
+Page navigation
 
 6. style.css
 
 Central styling for all pages.
 
-Includes layout grids, button designs, hover effects, animations, and more.
+Includes layout grids, buttons, hover effects, animations, and more.
 
 📸 Screenshots
-
-Images of different sections of the website:
-
 🎭 Mood Selection
-
-![Mood Selection](./screenshots/mood selection.png)
 
 🎧 Song Selection
 
-![Song Selection](./screenshots/song selection.png)
-
 ▶️ Audio Player
-
-![Audio Player](./screenshots/audio play.png)
 
 🎨 Customize Page
 
@@ -111,13 +102,15 @@ Right-click index.html
 
 Choose Open With → Browser
 
-Explore the pages:
+Explore:
 
-Select a mood → browse songs
+Select a mood
 
-Play a track in player.html
+Browse songs
 
-Change themes in customize.html
+Play music in player.html
+
+Customize UI in customize.html
 
 📌 To Do
 
@@ -135,4 +128,5 @@ Change themes in customize.html
 
 📄 License
 
-This project is created for educational and personal use. It does not use external music APIs or store real user data.
+This project is created for educational and personal use.
+It does not use external music APIs or store real user data.
